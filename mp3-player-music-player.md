@@ -8,11 +8,11 @@ BY INSTALLING THE APPS ON YOUR MOBILE DEVICE, ENTERING INTO, CONNECTING TO, ACCE
 
 **RECORD_AUDIO**
 
-mp3 player - music player use the RECORD_AUDIO feature provided by mobile device, and don't collect any infomation from user. we use RECORD_AUDIO feature to change Sound Effect feature for playing music.
+mp3 player - music player uses the RECORD_AUDIO feature provided by mobile device, and doesnot collect any infomation from the user. we use RECORD_AUDIO feature to change Sound Effect feature for the purpose of playing music.
 
 **READ_PHONE_STATE**
 
-mp3 player - music player use the READ_PHONE_STATE feature provided by mobile device, and don't collect any infomation from user. we use READ_PHONE_STATE feature to listen to the phone state, whether to pause playing music.
+mp3 player - music player uses the READ_PHONE_STATE feature provided by mobile device, and doesnot collect any infomation from the user. we use READ_PHONE_STATE feature to listen to the phone state to check the nessary to pause music(e. g. An incoming call).
 
 **[Contact us]**
 
