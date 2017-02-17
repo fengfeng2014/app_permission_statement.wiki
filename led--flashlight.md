@@ -1,7 +1,13 @@
-**[android.permission.CAMERA]**
+**[Privacy Policy]**
 
-This permission is used to allow flashlight to open the flash of the camera, and it is used for lighting.
+Led Flashlight respect your preferences concerning the treatment of features provided by mobile device that we may use. This Privacy Policy explains what kind of features we use. 
 
-**[Privacy Rights Declaration]**
+BY INSTALLING THE APPS ON YOUR MOBILE DEVICE, ENTERING INTO, CONNECTING TO, ACCESSING AND/OR USING THE APPS, YOU AGREE TO THE TERMS AND CONDITIONS SET FORTH IN THIS PRIVACY POLICY. PLEASE NOTE: IF YOU OR, AS APPLICABLE, YOUR LEGAL GUARDIAN, DISAGREE TO ANY TERM PROVIDED HEREIN, YOU MAY NOT INSTALL, ACCESS AND/OR USE THE APPS AND YOU ARE REQUESTED TO PROMPTLY ERASE THEM, AND ANY PART THEREOF, FROM YOUR MOBILE DEVICE.
 
-I promise all the user-permissions here is only for the app's functional features. They will not be used for any other illegal purpose.
+**[Features we use]**
+
+Led Flashlight only use the camera feature provided by mobile device, and don't collect any infomation from user.  we use CAMERA feature to open the flash of the camera, and it is used for lighting.
+
+**[Contact us]**
+
+ If you have any questions regarding privacy while using the Apps, or have questions about our practices, please contact us via email at sealvsweal@gmail.com. 
